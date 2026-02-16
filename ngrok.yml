@@ -1,0 +1,11 @@
+version: "2"
+authtoken: 36V875FCanZ147yTRhwD9EGuF9S_5SYHRK8CDwRCCaUZUmnCN
+tunnels:
+  laravel:
+    addr: apache:80
+    proto: http
+    schemes:
+      - https
+    inspect: true
+web_addr: 0.0.0.0:4040
+

@@ -1,0 +1,77 @@
+@use 'bootstrap/scss/bootstrap' as *;
+
+body {
+    font-family: 'LINE Seed Sans TH', sans-serif;
+}
+
+.main{
+    position: relative;
+    background: linear-gradient(to top,#98e8db,#005594);
+    overflow: hidden;
+}
+.temple{
+    background-image: url('../images/temple.png');
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: bottom right;
+    background-attachment: fixed;
+    @media screen and (max-width: 768px){
+        background-position: bottom left;
+    }
+}
+
+.river {
+    position: absolute;
+    width: 100%;
+    height: 325px;
+    bottom: 0;
+    &::before{
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to top,#0f5691,#98e8db);
+        z-index: 1;
+    }
+    &::after{
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;    
+        background-image: url('../images/water.png');
+        background-position: center center;
+        z-index: 2;
+    }
+}
+.krathong-container{
+    position: absolute;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    .krathong{
+        width: 100px;
+        height: 100px;  
+    }
+    .wish{
+        background-color: #fff;
+        border-radius: 12px;
+        padding: 4px 12px;
+        font-size: 0.825rem;
+        margin-top: 5px;
+    }
+}
+
+@keyframes float {
+    from { left:-100px;}
+    to { left:100%; }
+}
+@keyframes wave {
+    from{transform: translateY(0) rotate(-10deg);}
+    to{transform: translateY(0) rotate(10deg);}
+}

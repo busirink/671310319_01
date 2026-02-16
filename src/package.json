@@ -1,0 +1,27 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite"
+    },
+    "devDependencies": {
+        "autoprefixer": "^10.4.20",
+        "axios": "^1.7.4",
+        "concurrently": "^9.0.1",
+        "laravel-echo": "^2.2.6",
+        "laravel-vite-plugin": "^1.2.0",
+        "postcss": "^8.4.47",
+        "pusher-js": "^8.4.0",
+        "tailwindcss": "^3.4.13",
+        "vite": "^6.0.11"
+    },
+    "dependencies": {
+        "@inertiajs/vue3": "^2.3.1",
+        "@vitejs/plugin-vue": "^6.0.3",
+        "apexcharts": "^5.3.6",
+        "bootstrap": "^5.3.8",
+        "sass": "1.77.6",
+        "vue3-apexcharts": "^1.10.0"
+    }
+}
